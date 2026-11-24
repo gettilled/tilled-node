@@ -1,0 +1,5 @@
+# The Node.js SDK, generated from Falcon's public API spec and published to npm by a weekly CI job.
+*                                         @gettilled/integrations
+
+# Foundations (@gettilled/foundations): CI, container/deploy tooling, health checks
+/.github/                                 @gettilled/foundations
